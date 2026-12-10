@@ -46,6 +46,12 @@ sonnet sparkle spring stone storm sugar sunset swift tiger timber topaz
 treasure tunnel violet walnut water willow wolf yarn yellow zenith zinc
 """.split()
 
+# ------------------------------------------------------ password manager ---
+try:
+    from pm_integration import save_to_manager, available_managers
+except ImportError:
+    save_to_manager = None
+
 # ------------------------------------------------------------ generators ---
 
 def build_pool(use_lower, use_upper, use_digits, use_symbols, avoid_ambiguous):
