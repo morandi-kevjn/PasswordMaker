@@ -13,5 +13,5 @@ def main():
     print("Generated password: ", generate_password(length))
 
 
-if __name__ == 'main':
+if __name__ == "__main__":
     main()
